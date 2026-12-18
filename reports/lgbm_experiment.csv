@@ -1,0 +1,7 @@
+window,s9_s14,val_rmse,test_rmse
+30,True,17.3,16.7
+10,True,17.5,20.0
+20,True,17.6,18.8
+30,False,18.2,17.7
+10,False,18.3,21.3
+20,False,18.3,19.2

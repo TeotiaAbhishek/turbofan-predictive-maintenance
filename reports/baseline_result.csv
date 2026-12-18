@@ -1,0 +1,2 @@
+model,features,test_rmse
+Linear regression,12 sensors,22.9
