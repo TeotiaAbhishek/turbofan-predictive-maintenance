@@ -4,7 +4,7 @@ import pandas as pd
 ALL_SENSORS = [f"s{i}" for i in range(1, 22)]
 
 # Flat in FD001: inlet conditions and demand settings at a single flight condition
-CONSTANT_SENSORS = ["s1", "s5", "s6", "s10", "s16", "s18", "s19"]
+CONSTANT_SENSORS = ["set3", "s1", "s5", "s6", "s10", "s16", "s18", "s19"]
 
 # The 14 sensors that change as the compressor wears
 USEFUL_SENSORS = [s for s in ALL_SENSORS if s not in CONSTANT_SENSORS]
